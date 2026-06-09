@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\bin\Debug\APL Tournament Tracker.exe.config
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\bin\Debug\APL Tournament Tracker.exe
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\bin\Debug\APL Tournament Tracker.pdb
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL Tournament Tracker.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL_Tournament_Tracker.Properties.Resources.resources
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL Tournament Tracker.csproj.GenerateResource.cache
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL Tournament Tracker.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL Tournament Tracker.exe
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL Tournament Tracker.pdb
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL_Tournament_Tracker.signup.resources
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL_Tournament_Tracker.Login.resources
+C:\Users\User\Desktop\APL Cricket Tournament Tracker\APL Tournament Tracker\APL Tournament Tracker\obj\Debug\APL_Tournament_Tracker.Home.resources
